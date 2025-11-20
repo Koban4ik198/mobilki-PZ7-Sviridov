@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">New task in the para</string>
+    <string name="surname">Введите фамилию</string>
+    <string name="login">Вход</string>
+    <string name="help">Помощь</string>
+    <string name="contact_phone">Введите ваш контактный номер</string>
+    <string name="name">Введите имя</string>
+    <string name="check_politic">Согласен(-а) с условиями использования и политикой конфиденциальности</string>
+    <string name="registration">Зарегестрироваться</string>
+    <string name="click">КЛИК</string>
+    <string name="back">НАЗАД</string>
+    <string name="fat">Просто Жирный</string>
+    <string name="max0ut">Валов Сайтама MaX0utович</string>
+    <string name="nata">Наташа Грань</string>
+    <string name="rris">Шило Кристиан</string>
+    <string name="siberia">Сибиркинс Владс Грув</string>
+    <string name="kit">Кот и Не кот</string>
+    <string name="god">Исусов Влад</string>
+    <string name="fils">Андрей Филя</string>
+    <string name="boris">Борис,</string>
+    <string name="hi">приветствуем в нашем приложении</string>
+    <string name="moscow">Москва</string>
+    <string name="santy">Санкт-Петербург</string>
+    <string name="novosib">Новосибирск</string>
+    <string name="vladik">Владивосток</string>
+    <string name="infou">Подробная информация</string>
+    <string name="taskes">Предложения</string>
+</resources>
